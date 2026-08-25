@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credenciais / ambiente
+.env
+*.json
+
+# IDE
+.vscode/
+
+# Temporários
+temp/
